@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Study Vault</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="stylesheet" href="css/study.css">
+</head>
+
+<body id="screen">
+
+<h1>Study Vault</h1>
+
+<textarea placeholder="Write study notes here"></textarea>
+<textarea placeholder="Important formulas / points"></textarea>
+<textarea placeholder="Daily study material"></textarea>
+
+<p class="save">Notes auto-saved</p>
+
+<script src="js/unlock.js"></script>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
